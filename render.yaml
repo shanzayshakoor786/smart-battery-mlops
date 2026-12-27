@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: smart-battery
+    runtime: docker
+    plan: free
