@@ -1,7 +1,12 @@
 # - Streamlit web app
 import os, requests, streamlit as st
 from src.predict import predict
-from src.data import FEATURES, RANGES
+from src.data import FEATURES, RANGES, ROOT
+
+if not (ROOT / "models" / "model.joblib").exists():
+    (ROOT / "models").mkdir(exist_ok=True)
+    from src.train import train
+    train()
 
 st.set_page_config(page_title="Smart Battery Predictor", page_icon="🔋")
 st.title("🔋 Smart Battery Performance Predictor")
