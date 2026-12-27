@@ -1,0 +1,58 @@
+[
+  {
+    "version": 1,
+    "date": "2026-12-27 15:39:11.692661",
+    "data_hash": "b13419abe6d16afffb61b84c9d3ad778",
+    "metrics": {
+      "best_k": 17,
+      "knn_accuracy": 0.86,
+      "confusion_matrix": [
+        [
+          100,
+          14,
+          0
+        ],
+        [
+          7,
+          117,
+          6
+        ],
+        [
+          0,
+          15,
+          41
+        ]
+      ],
+      "linear_r2": 0.956,
+      "linear_mae": 1.22
+    }
+  },
+  {
+    "version": 2,
+    "date": "2026-12-27 15:44:04.668464",
+    "data_hash": "b13419abe6d16afffb61b84c9d3ad778",
+    "metrics": {
+      "best_k": 17,
+      "knn_accuracy": 0.86,
+      "confusion_matrix": [
+        [
+          100,
+          14,
+          0
+        ],
+        [
+          7,
+          117,
+          6
+        ],
+        [
+          0,
+          15,
+          41
+        ]
+      ],
+      "linear_r2": 0.956,
+      "linear_mae": 1.22
+    }
+  }
+]
