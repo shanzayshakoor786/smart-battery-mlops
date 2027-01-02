@@ -12,5 +12,4 @@
 
 Monitoring: `python -m src.monitor`
 Docker (optional): `docker build -t battery .` then `docker run -p 8501:8501 battery`
-Deploy: GitHub par push karein, render.com > New > Blueprint > repo select karein.
-Notebook: notebooks/battery_project.ipynb (cells upar se neeche chalayein).
+https://smart-battery-mlops-o83u6x5xsbxulctxkdvxt9.streamlit.app/
