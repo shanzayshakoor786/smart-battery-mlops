@@ -10,7 +10,7 @@ if not (ROOT / "models" / "model.joblib").exists():
 
 st.set_page_config(page_title="Smart Battery Predictor", page_icon="🔋")
 st.title("🔋 Smart Battery Performance Predictor")
-st.caption("Student project trained on synthetic data")
+st.caption("Student project trained on synthetic data | Version 2")
 defaults = [18, 400, 6, 32, 40]
 values = {f: st.slider(f.replace("_", " ").capitalize(), *RANGES[f], d)
           for f, d in zip(FEATURES, defaults)}
